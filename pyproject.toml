@@ -11,7 +11,7 @@ dependencies = ["strictyaml>=1.7.3,<2"]
 [dependency-groups]
 dev = [
     "coverage",
-    "mypy>=1.9.0,<2",
+    "mypy>=2.5.0,<3",
     "pytest",
     "ruff>=0.12.2",
 ]
@@ -22,7 +22,7 @@ default-groups = [
 ]
 
 [build-system]
-requires = ["uv_build>=0.8.0,<0.12"]
+requires = ["uv_build>=0.8.0,<0.15"]
 build-backend = "uv_build"
 
 [tool.pytest.ini_options]
