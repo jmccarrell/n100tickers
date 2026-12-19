@@ -162,6 +162,13 @@ Force the first release of a new year by running the Release workflow by hand
 with `override_version: 2027.0.0`.  knope ignores `Release-As:` in commit
 bodies.
 
+The override lasts only until the next push to `main`: every push reruns
+`prepare` without it, which force-pushes the `release` branch back to the
+computed version (`2026.18.0`).  Run the override after the last merge that
+belongs in the release, wait for any push-triggered run to finish first, and
+merge the release PR before anything else lands on `main`.  Check the release
+PR's title before merging it.
+
 ### The release token
 
 The `prepare` job authenticates as the `mcc-lab-agent` GitHub App: it mints a
