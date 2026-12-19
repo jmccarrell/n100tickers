@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027.0.0 (2026-12-19)
+
+### User-Visible Changes
+
+* December 2026 annual reconstitution ([29d6d6f](https://github.com/jmccarrell/n100tickers/commit/29d6d6f))
+
 ## 2026.17.1 (2026-11-20)
 
 ### Fixes
