@@ -156,3 +156,16 @@ changes:
       - WBD
     union:
       - MRNA
+  "2026-12-21":
+    difference:
+      - ALNY
+      - CRWV
+      - DXCM
+      - MCHP
+      - ODFL
+    union:
+      - ANT
+      - GM
+      - HLT
+      - KMB
+      - MDLN

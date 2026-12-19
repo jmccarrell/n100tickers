@@ -120,3 +120,20 @@ def test_oct_2026_mrna_wbd_swap() -> None:
     # On Oct 9, Moderna (MRNA) replaced Warner Bros. Discovery (WBD)
     # Source: https://ir.nasdaq.com/news-releases/news-release-details/moderna-inc-join-nasdaq-100-indexr-beginning-october-9-2026
     _test_one_swap(datetime.date.fromisoformat("2026-10-09"), "WBD", "MRNA", num_tickers_2026)
+
+
+def test_dec_2026_annual_reconstitution() -> None:
+    # On Dec 21, 2026, annual reconstitution:
+    # Removed: ALNY, CRWV, DXCM, MCHP, ODFL
+    # Added: ANT, GM, HLT, KMB, MDLN
+    tickers_before = tickers_as_of(2026, 12, 20)
+    tickers_after = tickers_as_of(2026, 12, 21)
+
+    # Total should remain 101 (5 removed, 5 added)
+    assert len(tickers_before) == num_tickers_2026
+    assert len(tickers_after) == num_tickers_2026
+
+    removed = {"ALNY", "CRWV", "DXCM", "MCHP", "ODFL"}
+    added = {"ANT", "GM", "HLT", "KMB", "MDLN"}
+    assert removed <= tickers_before and not removed & tickers_after
+    assert added <= tickers_after and not added & tickers_before
