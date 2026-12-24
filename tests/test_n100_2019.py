@@ -36,5 +36,6 @@ def test_tickers_2019() -> None:
     assert dec_23_removals.issubset(tickers_2019_dec_20)
     assert tickers_2019_dec_20.isdisjoint(dec_23_additions)
 
-    # there was a record of 21st Century Fox changing to Fox Corp.  But as near as I can tell, the ticker
-    # symbols were the same.
+    # the old 21st Century Fox shares were listed beside Fox Corp's FOX and FOXA for one day
+    assert tickers_as_of(2019, 3, 19) - tickers_as_of(2019, 3, 18) == {"TFCF", "TFCFA"}
+    assert tickers_as_of(2019, 3, 20) == tickers_as_of(2019, 3, 18)

@@ -47,8 +47,10 @@ def test_tickers_2022() -> None:
     assert len(tickers_as_of(2022, 2, 2)) == mid_year_num_tickers_2022
 
     # AMD completed its acquisition of Xilinx XLNX on or about 14 Feb.
-    # So AstraZeneca AZN replaces XLNX as of 22 Feb 2022.
-    _test_one_swap(datetime.date.fromisoformat("2022-02-22"), "XLNX", "AZN", mid_year_num_tickers_2022)
+    # AstraZeneca AZN only joined on 22 Feb, so the index held one security fewer in between.
+    assert tickers_as_of(2022, 2, 13) - tickers_as_of(2022, 2, 14) == {"XLNX"}
+    assert "AZN" not in tickers_as_of(2022, 2, 21)
+    assert tickers_as_of(2022, 2, 22) - tickers_as_of(2022, 2, 21) == {"AZN"}
 
     # On Jun 9, FB became META
     _test_one_swap(datetime.date.fromisoformat("2022-06-09"), "FB", "META", mid_year_num_tickers_2022)

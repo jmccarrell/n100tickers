@@ -15,21 +15,17 @@ def test_dec_2023_changes() -> None:
     assert len(tickers_as_of(2023, 1, 1)) == num_tickers_2023
     assert len(tickers_as_of(2023, 10, 1)) == num_tickers_2023
 
-    # On Dec 14, SeaGen (SGEN) was dropped after its merger with Pfizer, it was replaced by Take-Two
-    # Interactive (TTWO).
-    _test_one_swap(datetime.date.fromisoformat("2023-12-14"), "SGEN", "TTWO", num_tickers_2023)
-
     # On Dec 18, the annual re-ranking was applied:
     # Align Technology Inc (ALGN), eBay (EBAY), Enphase Energy (ENPH), JD.com (JD), Lucid Group (LCID) and
-    # Zoom Video Communications (ZOOM) were dropped.
+    # Zoom Video Communications (ZOOM) were dropped, as was SeaGen (SGEN) after its merger with Pfizer.
     assert len(tickers_as_of(2023, 12, 15)) == num_tickers_2023
-    tickers_removed_2023_12_18 = frozenset(("ALGN", "EBAY", "ENPH", "JD", "LCID", "ZM"))
+    tickers_removed_2023_12_18 = frozenset(("ALGN", "EBAY", "ENPH", "JD", "LCID", "SGEN", "ZM"))
     assert tickers_removed_2023_12_18.issubset(tickers_as_of(2023, 12, 15))
     assert tickers_removed_2023_12_18.isdisjoint(tickers_as_of(2023, 12, 18))
 
     # CDW, Coca-Cola Europacific Partners (CCEP), DoorDash (DASH), MongoDB Inc (MDB), Roper Technologies
-    # (ROP) and Splunk (SPLK) were added.
-    tickers_added_2023_12_18 = frozenset(("CDW", "CCEP", "DASH", "MDB", "ROP", "SPLK"))
+    # (ROP) and Splunk (SPLK) were added, and Take-Two Interactive (TTWO) replaced SeaGen.
+    tickers_added_2023_12_18 = frozenset(("CDW", "CCEP", "DASH", "MDB", "ROP", "SPLK", "TTWO"))
     assert tickers_added_2023_12_18.isdisjoint(tickers_as_of(2023, 12, 15))
     assert tickers_added_2023_12_18.issubset(tickers_as_of(2023, 12, 18))
     assert len(tickers_as_of(2023, 12, 18)) == num_tickers_2023

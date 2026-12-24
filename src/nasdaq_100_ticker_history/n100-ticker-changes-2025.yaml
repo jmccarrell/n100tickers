@@ -120,7 +120,9 @@ changes:
     union:
       - SOLS
 
-  "2025-11-06":
+  # Nasdaq's 2025 review gives this date:
+  #  https://indexes.nasdaqomx.com/docs/202601%20NDX%20Reconstitution%20and%20Performance%20Highlights.pdf
+  "2025-11-10":
     difference:
       - SOLS
 

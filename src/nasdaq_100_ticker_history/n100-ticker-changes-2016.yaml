@@ -61,6 +61,7 @@ tickers_on_Jan_1:
   - LMCA
   - LMCK
   - LRCX
+  - LVNTA
   - MAR
   - MAT
   - MDLZ
@@ -158,7 +159,19 @@ changes:
     union:
       - SHPG
 
+  # Liberty Expedia, listed for one day; Nasdaq's 2016 evaluation has it as an addition and a deletion:
+  #  https://indexes.nasdaqomx.com/docs/NDX100_AnnualEvaluation.pdf
+  '2016-11-07':
+    union:
+      - LEXEA
+
+  '2016-11-08':
+    difference:
+      - LEXEA
+
   # annual changes for 2016
+  # LILA and LILAK are in Nasdaq's 2016 evaluation:
+  #  https://indexes.nasdaqomx.com/docs/NDX100_AnnualEvaluation.pdf
   #  https://ir.nasdaq.com/news-releases/news-release-details/annual-changes-nasdaq-100-index-5
   '2016-12-19':
     difference:
@@ -171,3 +184,5 @@ changes:
       - HAS
       - HOLX
       - KLAC
+      - LILA
+      - LILAK

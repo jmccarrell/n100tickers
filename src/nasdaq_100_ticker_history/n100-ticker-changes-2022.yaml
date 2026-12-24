@@ -114,9 +114,13 @@ changes:
     union:
       - CEG
 
-  '2022-02-22':
+  # Removed ahead of its replacement; AZN joins Feb 22.
+  # Confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2022-02-14':
     difference:
       - XLNX
+
+  '2022-02-22':
     union:
       - AZN
 

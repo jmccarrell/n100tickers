@@ -114,6 +114,13 @@ changes:
       - SIRI
     union:
       - ARM
+  # GRAIL, spun off from Illumina. Confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2024-06-25':
+    union:
+      - GRAL
+  '2024-07-08':
+    difference:
+      - GRAL
   '2024-07-22':
     difference:
       - WBA

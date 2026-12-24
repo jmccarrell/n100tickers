@@ -61,7 +61,10 @@ tickers_on_Jan_1:
   - KLAC
   - LBTYA
   - LBTYK
+  - LILA
+  - LILAK
   - LRCX
+  - LVNTA
   - MAR
   - MCHP
   - MDLZ
@@ -106,6 +109,13 @@ tickers_on_Jan_1:
   - XRAY
 
 changes:
+  # Nasdaq's 2018 review lists the LILA, LILAK and LVNTA deletions; the dates are the endpoint's:
+  #  https://indexes.nasdaqomx.com/docs/Whats%20New%20with%20the%20Nasdaq-100.pdf
+  '2018-01-02':
+    difference:
+      - LILA
+      - LILAK
+
   # ticker change: The Priceline Group became Booking Holdings.
   '2018-02-27':
     difference:
@@ -113,9 +123,11 @@ changes:
     union:
       - BKNG
 
-  # ticker change: Liberty Interactive became Qurate Retail.
-  '2018-04-09':
+  # Liberty Ventures left, and the QVC Group ticker changed from QVCA to QRTEA.
+  # The ticker change is confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2018-03-12':
     difference:
+      - LVNTA
       - QVCA
     union:
       - QRTEA

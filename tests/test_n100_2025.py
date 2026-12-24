@@ -34,10 +34,10 @@ def test_oct_2025_sols_added() -> None:
 
 
 def test_nov_2025_sols_removed() -> None:
-    # On Nov 6, 2025, SOLS was removed for not meeting weight requirements,
+    # On Nov 10, 2025, SOLS was removed for not meeting weight requirements,
     # returning the total to 101.
-    tickers_before = tickers_as_of(2025, 11, 5)
-    tickers_after = tickers_as_of(2025, 11, 6)
+    tickers_before = tickers_as_of(2025, 11, 9)
+    tickers_after = tickers_as_of(2025, 11, 10)
     assert len(tickers_before) == num_tickers_2025 + 1
     assert len(tickers_after) == num_tickers_2025
     assert "SOLS" in tickers_before

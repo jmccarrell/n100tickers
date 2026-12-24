@@ -106,6 +106,18 @@ tickers_on_Jan_1:
   - XLNX
 
 changes:
+  # The old 21st Century Fox shares, listed beside the new FOX and FOXA for one day.
+  # Confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2019-03-19':
+    union:
+      - TFCF
+      - TFCFA
+
+  '2019-03-20':
+    difference:
+      - TFCF
+      - TFCFA
+
   # two ticker changes landed the same day: Ctrip became Trip.com Group and
   # Symantec became NortonLifeLock.
   '2019-11-05':

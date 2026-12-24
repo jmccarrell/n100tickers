@@ -20,9 +20,9 @@ def test_jan_2026_vsnt_spinoff_and_removal() -> None:
     assert len(tickers_after_add) == num_tickers_2026 + 1
     assert "VSNT" in tickers_after_add
 
-    # VSNT removed on Jan 9 (failed weight requirements)
-    tickers_before_rem = tickers_as_of(2026, 1, 8)
-    tickers_after_rem = tickers_as_of(2026, 1, 9)
+    # VSNT removed on Jan 14 (failed weight requirements)
+    tickers_before_rem = tickers_as_of(2026, 1, 13)
+    tickers_after_rem = tickers_as_of(2026, 1, 14)
     assert len(tickers_before_rem) == num_tickers_2026 + 1
     assert len(tickers_after_rem) == num_tickers_2026
     assert "VSNT" not in tickers_after_rem
