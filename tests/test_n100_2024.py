@@ -47,3 +47,9 @@ def test_2024_linde_splunk_swap() -> None:
     # On March 18, Linde plc replaced Splunk after Cisco Systems completed Splunk acquisition.
     # https://en.wikipedia.org/wiki/Nasdaq-100#cite_ref-80
     _test_one_swap(datetime.date.fromisoformat("2024-03-18"), "SPLK", "LIN", num_tickers_2024)
+
+
+def test_2024_gral_spinoff_and_removal() -> None:
+    # GRAIL (GRAL) was spun off from Illumina
+    assert tickers_as_of(2024, 6, 25) - tickers_as_of(2024, 6, 24) == {"GRAL"}
+    assert tickers_as_of(2024, 7, 7) - tickers_as_of(2024, 7, 8) == {"GRAL"}

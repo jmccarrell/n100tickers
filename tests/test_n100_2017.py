@@ -4,7 +4,7 @@ from nasdaq_100_ticker_history import tickers_as_of
 
 from .helpers import _test_at_year_boundary, _test_one_swap
 
-num_tickers_2017 = 104
+num_tickers_2017 = 107
 
 
 def test_tickers_2017() -> None:

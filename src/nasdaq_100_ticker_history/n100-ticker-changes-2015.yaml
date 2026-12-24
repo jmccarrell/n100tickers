@@ -64,6 +64,7 @@ tickers_on_Jan_1:
   - LMCA
   - LMCK
   - LRCX
+  - LVNTA
   - MAR
   - MAT
   - MDLZ
@@ -118,12 +119,17 @@ changes:
       - WBA
 
   '2015-07-02':
+    union:
+      - LILA
+      - LILAK
+
+  # ticker change: Kraft Foods Group became Kraft Heinz.
+  # Confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2015-07-06':
     difference:
       - KRFT
     union:
       - KHC
-      - LILA
-      - LILAK
 
   # Removed ahead of its replacement; JD joins Jul 29.
   '2015-07-24':

@@ -122,12 +122,8 @@ changes:
     union:
       - TTD
 
-  '2023-12-14':
-    difference:
-      - SGEN
-    union:
-      - TTWO
-
+  # TTWO replaced SGEN on the day of the annual changes. The endpoint lists SGEN as $SGEN$ on
+  # Dec 15: stopped trading, not yet removed (docs/adr/0004).
   '2023-12-18':
     difference:
       - ALGN
@@ -135,6 +131,7 @@ changes:
       - ENPH
       - JD
       - LCID
+      - SGEN
       - ZM
     union:
       - CDW
@@ -143,3 +140,4 @@ changes:
       - MDB
       - ROP
       - SPLK
+      - TTWO

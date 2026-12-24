@@ -39,10 +39,17 @@ def test_tickers_2018() -> None:
 
 def test_2018_ticker_changes() -> None:
     """Two members changed ticker in 2018. They are index members throughout, so
-    the count is unchanged and only the symbol moves."""
+    only the symbol moves."""
 
     # https://ir.bookingholdings.com/news/news-details/2018/The-Priceline-Group-Inc.-NASDAQ-PCLN-Announces-Name-Change-to-Booking-Holdings-Inc.-02-21-2018/default.aspx
-    _test_one_swap(datetime.date.fromisoformat("2018-02-27"), "PCLN", "BKNG", num_tickers_2018)
+    _test_one_swap(datetime.date.fromisoformat("2018-02-27"), "PCLN", "BKNG", num_tickers_2018 + 1)
 
-    # Liberty Interactive became Qurate Retail
-    _test_one_swap(datetime.date.fromisoformat("2018-04-09"), "QVCA", "QRTEA", num_tickers_2018)
+    # the QVC Group ticker changed on the day Liberty Ventures (LVNTA) left the index
+    before = tickers_as_of(2018, 3, 11)
+    on = tickers_as_of(2018, 3, 12)
+    assert before - on == {"LVNTA", "QVCA"}
+    assert on - before == {"QRTEA"}
+
+
+def test_jan_2018_liberty_latin_america_removed() -> None:
+    assert tickers_as_of(2018, 1, 1) - tickers_as_of(2018, 1, 2) == {"LILA", "LILAK"}
