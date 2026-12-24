@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027.0.1 (2026-12-24)
+
+### Fixes
+
+* match membership to Nasdaq's start-of-day lists, 2014-2026 ([a438002](https://github.com/jmccarrell/n100tickers/commit/a438002))
+* add CMCSK, a member from 2014-12-22 to 2015-12-11 ([e3b4d2f](https://github.com/jmccarrell/n100tickers/commit/e3b4d2f))
+* move the LMCA to STRZA change from 2013-01-15 to 2013-01-14 ([ecd25e9](https://github.com/jmccarrell/n100tickers/commit/ecd25e9))
+
 ## 2027.0.0 (2026-12-19)
 
 ### User-Visible Changes
