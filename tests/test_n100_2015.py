@@ -4,7 +4,7 @@ from nasdaq_100_ticker_history import tickers_as_of
 
 from .helpers import _test_at_year_boundary, _test_one_swap
 
-num_tickers_2015_boy = 106  # num tickers at the start of 2015
+num_tickers_2015_boy = 107  # num tickers at the start of 2015
 num_tickers_2015_eoy = 106  # number of tickers at the end of 2015
 
 
@@ -42,7 +42,7 @@ def test_tickers_2015() -> None:
     assert jul_1_tickers <= jul_2_tickers
 
     # Kraft Foods Group became Kraft Heinz
-    _test_one_swap(datetime.date.fromisoformat("2015-07-06"), "KRFT", "KHC", 108)
+    _test_one_swap(datetime.date.fromisoformat("2015-07-06"), "KRFT", "KHC", 109)
 
     # Nasdaq removed Catamaran (CTRX) before market open Jul 24, and JD.com (JD)
     # only joined on Jul 29, so the index held one security fewer in between.
@@ -50,19 +50,22 @@ def test_tickers_2015() -> None:
     # https://ir.nasdaq.com/news-releases/news-release-details/jdcom-inc-join-nasdaq-100-index-beginning-july-29-2015
     jul_23_tickers = tickers_as_of(2015, 7, 23)
     jul_24_tickers = tickers_as_of(2015, 7, 24)
-    assert len(jul_23_tickers) == 108
-    assert len(jul_24_tickers) == 107
+    assert len(jul_23_tickers) == 109
+    assert len(jul_24_tickers) == 108
     assert "CTRX" in jul_23_tickers
     assert "CTRX" not in jul_24_tickers
 
-    _test_one_swap(datetime.date.fromisoformat("2015-07-27"), "DTV", "BMRN", 107)
+    _test_one_swap(datetime.date.fromisoformat("2015-07-27"), "DTV", "BMRN", 108)
 
     jul_28_tickers = tickers_as_of(2015, 7, 28)
     jul_29_tickers = tickers_as_of(2015, 7, 29)
-    assert len(jul_28_tickers) == 107
-    assert len(jul_29_tickers) == 108
+    assert len(jul_28_tickers) == 108
+    assert len(jul_29_tickers) == 109
     assert "JD" not in jul_28_tickers
     assert "JD" in jul_29_tickers
-    _test_one_swap(datetime.date.fromisoformat("2015-08-03"), "SIAL", "SWKS", 108)
-    _test_one_swap(datetime.date.fromisoformat("2015-10-07"), "ALTR", "INCY", 108)
-    _test_one_swap(datetime.date.fromisoformat("2015-11-11"), "BRCM", "PYPL", 108)
+    _test_one_swap(datetime.date.fromisoformat("2015-08-03"), "SIAL", "SWKS", 109)
+    _test_one_swap(datetime.date.fromisoformat("2015-10-07"), "ALTR", "INCY", 109)
+    _test_one_swap(datetime.date.fromisoformat("2015-11-11"), "BRCM", "PYPL", 109)
+
+    # Comcast's Class A Special left with no replacement
+    assert tickers_as_of(2015, 12, 13) - tickers_as_of(2015, 12, 14) == {"CMCSK"}

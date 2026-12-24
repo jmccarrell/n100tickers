@@ -134,8 +134,8 @@ changes:
     union:
       - LVNTA
 
-  # The source table also lists CMCSA as an addition here. It was already a member; the security that
-  # joined was Comcast's Class A Special (CMCSK), which this package does not carry.
+  # The source table lists CMCSA as an addition here. It was already a member; the security that joined
+  # was Comcast's Class A Special (CMCSK), confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
   '2014-12-22':
     difference:
       - EXPE
@@ -143,6 +143,7 @@ changes:
       - MXIM
     union:
       - AAL
+      - CMCSK
       - EA
       - FOX
       - LBTYK

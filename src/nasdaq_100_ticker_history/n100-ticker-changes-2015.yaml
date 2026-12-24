@@ -26,6 +26,7 @@ tickers_on_Jan_1:
   - CHRW
   - CHTR
   - CMCSA
+  - CMCSK
   - COST
   - CSCO
   - CTRX
@@ -163,6 +164,11 @@ changes:
       - BRCM
     union:
       - PYPL
+
+  # Comcast's Class A Special. Confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2015-12-14':
+    difference:
+      - CMCSK
 
   # annual changes for 2015
   #  https://ir.nasdaq.com/news-releases/news-release-details/annual-changes-nasdaq-100-index-4

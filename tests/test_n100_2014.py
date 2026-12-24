@@ -5,7 +5,7 @@ from nasdaq_100_ticker_history import tickers_as_of
 from .helpers import _test_at_year_boundary, _test_one_swap
 
 num_tickers_2014_boy = 100  # num tickers at the start of 2014
-num_tickers_2014_eoy = 106  # number of tickers at the end of 2014
+num_tickers_2014_eoy = 107  # number of tickers at the end of 2014
 
 
 def test_year_boundary_2014_2015() -> None:
@@ -51,7 +51,7 @@ def test_tickers_2014() -> None:
     removals = frozenset(("EXPE", "FFIV", "MXIM"))
     assert removals.issubset(before)
     assert on.isdisjoint(removals)
-    additions = frozenset(("AAL", "EA", "FOX", "LBTYK", "LRCX"))
+    additions = frozenset(("AAL", "CMCSK", "EA", "FOX", "LBTYK", "LRCX"))
     assert additions.isdisjoint(before)
     assert additions.issubset(on)
-    assert len(on) == len(before) - 3 + 5
+    assert len(on) == len(before) - 3 + 6
