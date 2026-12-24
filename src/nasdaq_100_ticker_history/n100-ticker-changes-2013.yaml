@@ -106,7 +106,9 @@ changes:
   # Dates follow Nasdaq's index announcements (docs/adr/0002); this Wikipedia page is only a lead to them:
   #  https://en.wikipedia.org/wiki/Historical_components_of_the_Nasdaq-100
 
-  '2013-01-15':
+  # The spin-off of Liberty Media left Starz, the old Liberty Media, in the index.
+  # Confirmed by Nasdaq's index data endpoint only (docs/adr/0004).
+  '2013-01-14':
     difference:
       - LMCA
     union:

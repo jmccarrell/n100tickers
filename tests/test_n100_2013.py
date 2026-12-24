@@ -16,7 +16,7 @@ def test_tickers_2013() -> None:
     assert len(tickers_as_of(2013, 1, 1)) == num_tickers_2013_boy
     assert len(tickers_as_of(2013, 12, 31)) == num_tickers_2013_eoy
 
-    _test_one_swap(datetime.date.fromisoformat("2013-01-15"), "LMCA", "STRZA", num_tickers_2013_boy)
+    _test_one_swap(datetime.date.fromisoformat("2013-01-14"), "LMCA", "STRZA", num_tickers_2013_boy)
     _test_one_swap(datetime.date.fromisoformat("2013-03-18"), "STRZA", "KRFT", num_tickers_2013_boy)
     _test_one_swap(datetime.date.fromisoformat("2013-06-05"), "VMED", "LMCA", num_tickers_2013_boy)
     _test_one_swap(datetime.date.fromisoformat("2013-06-06"), "PRGO", "NFLX", num_tickers_2013_boy)
