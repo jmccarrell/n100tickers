@@ -148,7 +148,7 @@ wheels = [
 
 [[package]]
 name = "nasdaq-100-ticker-history"
-version = "2027.0.0"
+version = "2027.0.1"
 source = { editable = "." }
 dependencies = [
     { name = "strictyaml" },
