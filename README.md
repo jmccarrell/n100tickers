@@ -47,6 +47,10 @@ True
 
 ```
 
+## Related work
+
+- [Nasdaq-100 removals and returns](https://github.com/AveCeasar/nasdaq-100-removals) — A CSV of 129 Nasdaq-100 removals from December 2015 to December 2026, with removal reasons and available returns against QQQ.
+
 ## Release history
 
 Releases from 2026.10.1 onward are recorded in [CHANGELOG.md](CHANGELOG.md).  The history through
