@@ -103,8 +103,8 @@ tickers_on_Jan_1:
   - YHOO
 changes:
   # tickers_on_Jan_1 is the 2000 file's opening list with this year's changes undone
-  # (docs/adr/0005). Each change names the document that states it. The full member list on
-  # Nasdaq's component page, data as of 1999-01-27, agrees:
+  # (docs/adr/0005). Each change names the document that states it, or says it is inferred. The
+  # full member list on Nasdaq's component page, data as of 1999-01-27, agrees:
   #  https://web.archive.org/web/19990128174447id_/http://nasdaq.com/asp/nasdaq100_activity.stm
 
   #  https://web.archive.org/web/20000519025211id_/http://www.nasdaqnews.com/news/pr99/ne_section99_04.html
@@ -168,7 +168,7 @@ changes:
   # Siebel replaces Ascend:
   #  https://web.archive.org/web/20000824143927id_/http://www.nasdaqnews.com/news/pr99/ne_section99_156.html
   # PHSYB to PHSY is a ticker change, not an index change: PacifiCare's two share classes became
-  # one. The day is from Nasdaq's notice to traders:
+  # one. The PacifiCare filings read give no day; Nasdaq's notice to traders does:
   #  https://web.archive.org/web/20000118042827id_/http://nasdaqtrader.com/Trader/News/nasdaq100index/990621a.stm
   '1999-06-25':
     difference:
