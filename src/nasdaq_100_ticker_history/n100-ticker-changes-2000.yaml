@@ -1,0 +1,181 @@
+---
+year: 2000
+tickers_on_Jan_1:
+  - AAPL
+  - ADBE
+  - ADCT
+  - ADLAC
+  - ADPT
+  - ALTR
+  - AMAT
+  - AMCC
+  - AMGN
+  - AMZN
+  - APCC
+  - APOL
+  - ATHM
+  - ATML
+  - BBBY
+  - BGEN
+  - BMCS
+  - BMET
+  - BVSN
+  - CEFT
+  - CHIR
+  - CIEN
+  - CMCSK
+  - CMGI
+  - CMVT
+  - CNET
+  - CNXT
+  - COMS
+  - COST
+  - CPWR
+  - CSCO
+  - CTAS
+  - CTXS
+  - DELL
+  - DISH
+  - DLTR
+  - EBAY
+  - ERICY
+  - ERTS
+  - FISV
+  - GBLX
+  - GENZ
+  - GMST
+  - IMNX
+  - INTC
+  - INTU
+  - ITWO
+  - JDSU
+  - KLAC
+  - LCOS
+  - LGTO
+  - LLTC
+  - LVLT
+  - MCHP
+  - MCLD
+  - MEDI
+  - MFNX
+  - MLHR
+  - MOLX
+  - MSFT
+  - MXIM
+  - NETA
+  - NOVL
+  - NSOL
+  - NTAP
+  - NTLI
+  - NWAC
+  - NXLK
+  - NXTL
+  - ORCL
+  - PAYX
+  - PCAR
+  - PHSY
+  - PMCS
+  - PMTC
+  - PSFT
+  - QCOM
+  - QLGC
+  - QTRN
+  - RFMD
+  - RNWK
+  - SANM
+  - SBUX
+  - SDLI
+  - SEBL
+  - SIAL
+  - SNPS
+  - SPLS
+  - SPOT
+  - SSCC
+  - SUNW
+  - TLAB
+  - USAI
+  - VISX
+  - VRTS
+  - VSTR
+  - VTSS
+  - WCOM
+  - XLNX
+  - YHOO
+changes:
+  # tickers_on_Jan_1 is the 2001 file's opening list with this year's changes undone
+  # (docs/adr/0005). Each change names the document that states it. The full member list in
+  # Nasdaq's quarterly notice to traders, effective 2000-03-20, agrees:
+  #  https://web.archive.org/web/20000829051052id_/http://www.nasdaqtrader.com/Trader/News/nasdaq100index/marchquarterly.stm
+
+  #  https://web.archive.org/web/20000815110448id_/http://www.nasdaqnews.com/news/pr2000/ne_section00_129.html
+  '2000-06-09':
+    difference:
+      - NSOL
+    union:
+      - VRSN
+
+  #  https://web.archive.org/web/20001101032712id_/http://www.nasdaqnews.com/news/pr2000/ne_section00_196.html
+  '2000-09-07':
+    difference:
+      - VISX
+    union:
+      - JNPR
+
+  # A ticker change, not an index change: NEXTLINK Communications became XO Communications, per
+  # its 10-Q for the quarter ended 2000-09-30:
+  #  https://www.sec.gov/Archives/edgar/data/1111634/000095013300004526/w42519e10-q.htm
+  '2000-09-26':
+    difference:
+      - NXLK
+    union:
+      - XOXO
+
+  #  https://web.archive.org/web/20001215125500id_/http://www.nasdaqnews.com/news/pr2000/ne_section00_235.html
+  '2000-10-27':
+    difference:
+      - NTLI
+    union:
+      - ARBA
+
+  #  https://web.archive.org/web/20001215135200id_/http://www.nasdaqnews.com/news/pr2000/ne_section00_236.html
+  '2000-10-30':
+    difference:
+      - LCOS
+    union:
+      - BRCM
+
+  #  https://web.archive.org/web/20001215203200id_/http://www.nasdaqnews.com/news/pr2000/ne_section00_243.html
+  '2000-11-06':
+    difference:
+      - GBLX
+    union:
+      - PALM
+
+  #  https://web.archive.org/web/20010216232814id_/http://www.nasdaqnews.com/news/pr2000/ne_section00_289.html
+  '2000-12-18':
+    difference:
+      - ADPT
+      - APCC
+      - APOL
+      - DLTR
+      - LGTO
+      - MLHR
+      - NETA
+      - NWAC
+      - PHSY
+      - QTRN
+      - SIAL
+      - SNPS
+    union:
+      - ABGX
+      - BEAS
+      - CHKP
+      - EXDS
+      - FLEX
+      - HGSI
+      - IDPH
+      - INKT
+      - MERQ
+      - MLNM
+      - RATL
+      - TMPW
