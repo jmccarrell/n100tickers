@@ -156,7 +156,7 @@ changes:
   # Inferred: no document found names both companies and the day (docs/adr/0005). Nasdaq's list of
   # notices to traders has a component change effective June 10, 1999, without the companies:
   #  https://web.archive.org/web/19991004205129id_/http://www.nasdaqtrader.com/dynamic/nasdaq100index.stm
-  # The full lists of 1999-05-06 and 1999-09-08 show this pair, the only one no release dates:
+  # The full lists of 1999-05-06 and 1999-09-08 show this pair, the only one no document dates:
   #  https://web.archive.org/web/19990508122640id_/http://www.nasdaq-amex.com/asp/nasdaq100_activity.stm
   #  https://web.archive.org/web/19990910022658id_/http://www.nasdaq-amex.com/asp/Nasdaq100_activity.stm
   '1999-06-10':
