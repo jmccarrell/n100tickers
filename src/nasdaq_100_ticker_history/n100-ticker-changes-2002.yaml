@@ -1,0 +1,190 @@
+---
+year: 2002
+tickers_on_Jan_1:
+  - AAPL
+  - ABGX
+  - ADBE
+  - ADCT
+  - ADLAC
+  - ADRX
+  - ALTR
+  - AMAT
+  - AMCC
+  - AMGN
+  - AMZN
+  - APOL
+  - ATML
+  - BBBY
+  - BEAS
+  - BGEN
+  - BMET
+  - BRCD
+  - BRCM
+  - CDWC
+  - CEFT
+  - CEPH
+  - CHIR
+  - CHKP
+  - CHTR
+  - CIEN
+  - CMCSK
+  - CMVT
+  - CNXT
+  - COST
+  - CPWR
+  - CSCO
+  - CTAS
+  - CTXS
+  - CYTC
+  - DELL
+  - DISH
+  - EBAY
+  - ERICY
+  - ERTS
+  - ESRX
+  - FISV
+  - FLEX
+  - GENZ
+  - GILD
+  - GMST
+  - HGSI
+  - ICOS
+  - IDPH
+  - IDTI
+  - IMCL
+  - IMNX
+  - INTC
+  - INTU
+  - ITWO
+  - IVGN
+  - JDSU
+  - JNPR
+  - KLAC
+  - LLTC
+  - MCHP
+  - MEDI
+  - MERQ
+  - MLNM
+  - MOLX
+  - MSFT
+  - MXIM
+  - NTAP
+  - NVDA
+  - NVLS
+  - NXTL
+  - ORCL
+  - PAYX
+  - PCAR
+  - PDLI
+  - PMCS
+  - PSFT
+  - QCOM
+  - QLGC
+  - RATL
+  - RFMD
+  - SANM
+  - SBUX
+  - SEBL
+  - SEPR
+  - SNPS
+  - SPLS
+  - SPOT
+  - SSCC
+  - SUNW
+  - SYMC
+  - TLAB
+  - TMPW
+  - USAI
+  - VRSN
+  - VRTS
+  - VTSS
+  - WCOM
+  - XLNX
+  - YHOO
+changes:
+  # tickers_on_Jan_1 is the 2003 file's opening list with this year's changes undone
+  # (docs/adr/0005). Each change names the release that states it. Nasdaq's component page,
+  # data as of 2002-01-23, agrees:
+  #  https://web.archive.org/web/20020124235332id_/http://dynamic.nasdaq.com/dynamic/nasdaq100_activity.stm
+
+  # Adelphia's ordinary symbol was ADLAC; the release prints ADLAE, whose E is a status letter:
+  #  https://web.archive.org/web/20020610200432id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_116.html
+  '2002-06-03':
+    difference:
+      - ADLAC
+    union:
+      - DLTR
+
+  #  https://web.archive.org/web/20020802071736id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_133.html
+  '2002-07-16':
+    difference:
+      - IMNX
+    union:
+      - SIAL
+
+  #  https://web.archive.org/web/20020805200916id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_138.html
+  '2002-07-24':
+    difference:
+      - WCOM
+    union:
+      - LNCR
+
+  # Nasdaq's index of its 2002 releases titles this one November 4; the release itself says
+  # November 7:
+  #  https://web.archive.org/web/20021218172713id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_173.html
+  '2002-11-07':
+    difference:
+      - CEFT
+    union:
+      - TEVA
+
+  # A change of share class, not a ticker change: Comcast's Class A stock replaced its Special
+  # Class A stock, which stayed listed:
+  #  https://web.archive.org/web/20021218173802id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_180.html
+  '2002-11-19':
+    difference:
+      - CMCSK
+    union:
+      - CMCSA
+
+  #  https://web.archive.org/web/20030324231818id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_186.html
+  '2002-12-16':
+    difference:
+      - GMST
+    union:
+      - PDCO
+
+  #  https://web.archive.org/web/20040309083757id_/http://www.nasdaqnews.com/news/pr2002/ne_section02_192.html
+  '2002-12-23':
+    difference:
+      - ABGX
+      - ADRX
+      - AMCC
+      - ATML
+      - CHTR
+      - CNXT
+      - CYTC
+      - IDTI
+      - IMCL
+      - ITWO
+      - PDLI
+      - PMCS
+      - RATL
+      - SEPR
+      - VTSS
+    union:
+      - APCC
+      - CHRW
+      - EXPD
+      - FAST
+      - FHCC
+      - GNTX
+      - HSIC
+      - LAMR
+      - PETM
+      - PIXR
+      - PTEN
+      - ROST
+      - RYAAY
+      - WFMI
+      - XRAY

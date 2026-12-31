@@ -20,8 +20,8 @@ The day a membership change first applies, as named in Nasdaq's announcement —
 _Avoid_: Change date, delisting date
 
 **Ticker**:
-The symbol a member traded under on the day in question.  A rename is a membership change on its effective date, so a query for a past day returns the symbol of that day.  A fifth letter Nasdaq adds to a symbol for a few weeks (a D or E, as in JAVAD) is not a rename: the base symbol is recorded throughout.
+The symbol a member traded under on the day in question.  A rename is a membership change on its effective date, so a query for a past day returns the symbol of that day.  A temporary letter Nasdaq puts on a symbol to mark the security's status (a D, E or Q, as in JAVAD) is not a rename, whether it is added to the symbol or replaces its last letter (ADLAC shown as ADLAE): the ordinary symbol is recorded throughout.
 _Avoid_: Current symbol
 
 **Primary source**:
-The start-of-day list Nasdaq's index data endpoint returned for a day (ADR 0004).  Nasdaq's own announcement of a membership change confirms it; failing that, an exchange or SEC notice such as a delisting notice or an 8-K.  Secondary sources, Wikipedia included, only point to where a primary source might be.
+From 2003-01-02, the start-of-day list Nasdaq's index data endpoint returned for a day (ADR 0004).  Nasdaq's own announcement of a membership change confirms it; failing that, an exchange or SEC notice such as a delisting notice or an 8-K.  Before 2003-01-02, the document that states an index change and its effective day: Nasdaq's announcement, or failing that the SEC filing or release of a company involved (ADR 0005).  Secondary sources, Wikipedia included, only point to where a primary source might be.
