@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027.2.0 (2026-12-31)
+
+### User-Visible Changes
+
+* cover 2001, from Nasdaq's releases ([eef35fb](https://github.com/jmccarrell/n100tickers/commit/eef35fb))
+
 ## 2027.1.0 (2026-12-31)
 
 ### User-Visible Changes
