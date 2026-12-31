@@ -1,0 +1,273 @@
+---
+year: 1999
+tickers_on_Jan_1:
+  - AAPL
+  - ADBE
+  - ADCT
+  - ADPT
+  - ADSK
+  - ALTR
+  - AMAT
+  - AMFM
+  - AMGN
+  - AMZN
+  - ANDW
+  - APCC
+  - APOL
+  - ASND
+  - ATML
+  - BBBY
+  - BGEN
+  - BMCS
+  - BMET
+  - CATP
+  - CBRL
+  - CEFT
+  - CEXP
+  - CHIR
+  - CMCSK
+  - CNTO
+  - COMR
+  - COMS
+  - COST
+  - CPWR
+  - CSCO
+  - CTAS
+  - CTXS
+  - DELL
+  - DLTR
+  - EFII
+  - ERICY
+  - ERTS
+  - FAST
+  - FDLNB
+  - FHCC
+  - FISV
+  - FORE
+  - GENZ
+  - HBOC
+  - IMNX
+  - INTC
+  - INTU
+  - JCOR
+  - KLAC
+  - LLTC
+  - LNCR
+  - LVLT
+  - MCCRK
+  - MCHP
+  - MCLD
+  - MLHR
+  - MOLX
+  - MSFT
+  - MUEI
+  - MXIM
+  - NETA
+  - NOBE
+  - NOVL
+  - NSCP
+  - NTLI
+  - NWAC
+  - NXTL
+  - ORCL
+  - PAYX
+  - PCAR
+  - PHSYB
+  - PMTC
+  - PSFT
+  - QCOM
+  - QNTM
+  - QTRN
+  - QWST
+  - ROST
+  - RTRSY
+  - RXSD
+  - SANM
+  - SBUX
+  - SIAL
+  - SNPS
+  - SPLS
+  - SPOT
+  - SSCC
+  - STEI
+  - SUNW
+  - TCOMA
+  - TECD
+  - TLAB
+  - USAI
+  - VRTS
+  - VTSS
+  - WCOM
+  - WTHG
+  - XLNX
+  - YHOO
+changes:
+  # tickers_on_Jan_1 is the 2000 file's opening list with this year's changes undone
+  # (docs/adr/0005). Each change names the document that states it, or says it is inferred. The
+  # full member list on Nasdaq's component page, data as of 1999-01-27, agrees:
+  #  https://web.archive.org/web/19990128174447id_/http://nasdaq.com/asp/nasdaq100_activity.stm
+
+  #  https://web.archive.org/web/20000519025211id_/http://www.nasdaqnews.com/news/pr99/ne_section99_04.html
+  '1999-01-13':
+    difference:
+      - HBOC
+    union:
+      - CMVT
+
+  # The release says effective at the close of trading on the day before.
+  #  https://web.archive.org/web/20000824144553id_/http://www.nasdaqnews.com/news/pr99/ne_section99_54.html
+  '1999-03-10':
+    difference:
+      - TCOMA
+    union:
+      - ATHM
+
+  # The release says effective at the close of trading on the day before.
+  #  https://web.archive.org/web/20000824144437id_/http://www.nasdaqnews.com/news/pr99/ne_section99_70.html
+  '1999-03-18':
+    difference:
+      - NSCP
+    union:
+      - CMGI
+
+  # The release says effective at the close of trading on the day before.
+  #  https://web.archive.org/web/20000603001038id_/http://www.nasdaqnews.com/news/pr99/ne_section99_119.html
+  '1999-05-05':
+    difference:
+      - JCOR
+    union:
+      - UNPH
+
+  # The release says effective at the close of trading on the day before.
+  #  https://web.archive.org/web/20000824144044id_/http://www.nasdaqnews.com/news/pr99/ne_section99_132.html
+  '1999-05-25':
+    difference:
+      - MCCRK
+    union:
+      - CNET
+
+  #  https://web.archive.org/web/20000815094600id_/http://www.nasdaqnews.com/news/pr99/ne_section99_133.html
+  '1999-05-28':
+    difference:
+      - FORE
+    union:
+      - LCOS
+
+  # Inferred: no document found names both companies and the day (docs/adr/0005). Nasdaq's list of
+  # notices to traders has a component change effective June 10, 1999, without the companies:
+  #  https://web.archive.org/web/19991004205129id_/http://www.nasdaqtrader.com/dynamic/nasdaq100index.stm
+  # The full lists of 1999-05-06 and 1999-09-08 show this pair, the only one no document dates:
+  #  https://web.archive.org/web/19990508122640id_/http://www.nasdaq-amex.com/asp/nasdaq100_activity.stm
+  #  https://web.archive.org/web/19990910022658id_/http://www.nasdaq-amex.com/asp/Nasdaq100_activity.stm
+  '1999-06-10':
+    difference:
+      - NOBE
+    union:
+      - VISX
+
+  # Siebel replaces Ascend:
+  #  https://web.archive.org/web/20000824143927id_/http://www.nasdaqnews.com/news/pr99/ne_section99_156.html
+  # PHSYB to PHSY is a ticker change, not an index change: PacifiCare's two share classes became
+  # one. The PacifiCare filings read give no day; Nasdaq's notice to traders does:
+  #  https://web.archive.org/web/20000118042827id_/http://nasdaqtrader.com/Trader/News/nasdaq100index/990621a.stm
+  '1999-06-25':
+    difference:
+      - ASND
+      - PHSYB
+    union:
+      - PHSY
+      - SEBL
+
+  # A ticker change, not an index change: Uniphase became JDS Uniphase, per its S-3 filed 1999-07-14:
+  #  https://www.sec.gov/Archives/edgar/data/912093/000089161899003126/0000891618-99-003126.txt
+  '1999-07-06':
+    difference:
+      - UNPH
+    union:
+      - JDSU
+
+  #  https://web.archive.org/web/20000815194736id_/http://www.nasdaqnews.com/news/pr99/ne_section99_172.html
+  '1999-07-14':
+    difference:
+      - AMFM
+    union:
+      - CNXT
+
+  # No release of Nasdaq's was found; this is CIENA's own:
+  #  https://web.archive.org/web/20000616015711id_/http://www.ciena.com/news/archive/1999/07/07.29.1999pr.html
+  '1999-08-04':
+    difference:
+      - QNTM
+    union:
+      - CIEN
+
+  #  https://web.archive.org/web/20000421214426id_/http://www.nasdaqnews.com/news/pr99/ne_section99_213.html
+  '1999-09-09':
+    difference:
+      - FDLNB
+    union:
+      - GBLX
+
+  #  https://web.archive.org/web/20000607225754id_/http://www.nasdaqnews.com/news/pr99/ne_section99_229.html
+  '1999-10-06':
+    difference:
+      - CNTO
+    union:
+      - EBAY
+
+  #  https://web.archive.org/web/20000123032036id_/http://www.nasdaqnews.com/news/pr99/ne_section99_245.html
+  '1999-10-27':
+    difference:
+      - CEXP
+    union:
+      - VSTR
+
+  #  https://web.archive.org/web/20000609143121id_/http://www.nasdaqnews.com/news/pr99/ne_section99_265.html
+  '1999-11-22':
+    difference:
+      - COMR
+    union:
+      - RNWK
+
+  #  https://web.archive.org/web/20000525105702id_/http://www.nasdaqnews.com/news/pr99/ne_section99_286.html
+  '1999-12-20':
+    difference:
+      - ADSK
+      - ANDW
+      - CATP
+      - CBRL
+      - EFII
+      - FAST
+      - FHCC
+      - LNCR
+      - MUEI
+      - ROST
+      - RTRSY
+      - RXSD
+      - STEI
+      - TECD
+      - WTHG
+    union:
+      - ADLAC
+      - AMCC
+      - BVSN
+      - DISH
+      - ITWO
+      - LGTO
+      - MEDI
+      - MFNX
+      - NSOL
+      - NTAP
+      - NXLK
+      - PMCS
+      - QLGC
+      - RFMD
+      - SDLI
+
+  # This release moves the day, first announced as 2000-01-03.
+  #  https://web.archive.org/web/20000815093805id_/http://www.nasdaqnews.com/news/pr99/ne_section99_302.html
+  '1999-12-30':
+    difference:
+      - QWST
+    union:
+      - GMST
