@@ -1,0 +1,184 @@
+---
+year: 2001
+tickers_on_Jan_1:
+  - AAPL
+  - ABGX
+  - ADBE
+  - ADCT
+  - ADLAC
+  - ALTR
+  - AMAT
+  - AMCC
+  - AMGN
+  - AMZN
+  - ARBA
+  - ATHM
+  - ATML
+  - BBBY
+  - BEAS
+  - BGEN
+  - BMCS
+  - BMET
+  - BRCM
+  - BVSN
+  - CEFT
+  - CHIR
+  - CHKP
+  - CIEN
+  - CMCSK
+  - CMGI
+  - CMVT
+  - CNET
+  - CNXT
+  - COMS
+  - COST
+  - CPWR
+  - CSCO
+  - CTAS
+  - CTXS
+  - DELL
+  - DISH
+  - EBAY
+  - ERICY
+  - ERTS
+  - EXDS
+  - FISV
+  - FLEX
+  - GENZ
+  - GMST
+  - HGSI
+  - IDPH
+  - IMNX
+  - INKT
+  - INTC
+  - INTU
+  - ITWO
+  - JDSU
+  - JNPR
+  - KLAC
+  - LLTC
+  - LVLT
+  - MCHP
+  - MCLD
+  - MEDI
+  - MERQ
+  - MFNX
+  - MLNM
+  - MOLX
+  - MSFT
+  - MXIM
+  - NOVL
+  - NTAP
+  - NXTL
+  - ORCL
+  - PALM
+  - PAYX
+  - PCAR
+  - PMCS
+  - PMTC
+  - PSFT
+  - QCOM
+  - QLGC
+  - RATL
+  - RFMD
+  - RNWK
+  - SANM
+  - SBUX
+  - SDLI
+  - SEBL
+  - SPLS
+  - SPOT
+  - SSCC
+  - SUNW
+  - TLAB
+  - TMPW
+  - USAI
+  - VRSN
+  - VRTS
+  - VSTR
+  - VTSS
+  - WCOM
+  - XLNX
+  - XOXO
+  - YHOO
+changes:
+  # tickers_on_Jan_1 is the 2002 file's opening list with this year's changes undone
+  # (docs/adr/0005). Each change names the release that states it. Nasdaq's component page,
+  # data as of 2001-02-01, agrees:
+  #  https://web.archive.org/web/20010204202300id_/http://dynamic.nasdaq.com/dynamic/nasdaq100_activity.stm
+
+  #  https://web.archive.org/web/20010609194424id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_036.html
+  '2001-02-13':
+    difference:
+      - SDLI
+    union:
+      - BRCD
+
+  #  https://web.archive.org/web/20010609235100id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_065.html
+  '2001-03-13':
+    difference:
+      - BMCS
+    union:
+      - NVLS
+
+  #  https://web.archive.org/web/20010617094254id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_164.html
+  '2001-05-31':
+    difference:
+      - VSTR
+    union:
+      - NVDA
+
+  # At Home's ordinary symbol was ATHM; the release prints ATHMQ, whose Q is a status letter:
+  #  https://web.archive.org/web/20011002125435id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_280.html
+  '2001-10-04':
+    difference:
+      - ATHM
+    union:
+      - ADRX
+
+  # The release above says October 4; this later one moves it back to October 5. Exodus's
+  # ordinary symbol was EXDS; the Q in EXDSQ is a status letter:
+  #  https://web.archive.org/web/20011003093241id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_282.html
+  '2001-10-05':
+    difference:
+      - EXDS
+    union:
+      - GILD
+
+  #  https://web.archive.org/web/20011213225402id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_341.html
+  '2001-12-17':
+    difference:
+      - XOXO
+    union:
+      - APOL
+
+  #  https://web.archive.org/web/20030109075431id_/http://www.nasdaqnews.com/news/pr2001/ne_section01_343.html
+  '2001-12-24':
+    difference:
+      - ARBA
+      - BVSN
+      - CMGI
+      - CNET
+      - COMS
+      - INKT
+      - LVLT
+      - MCLD
+      - MFNX
+      - NOVL
+      - PALM
+      - PMTC
+      - RNWK
+    union:
+      - CDWC
+      - CEPH
+      - CHTR
+      - CYTC
+      - ESRX
+      - ICOS
+      - IDTI
+      - IMCL
+      - IVGN
+      - PDLI
+      - SEPR
+      - SNPS
+      - SYMC
