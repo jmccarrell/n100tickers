@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027.3.0 (2026-12-31)
+
+### User-Visible Changes
+
+* cover 2000, from Nasdaq's releases ([38e962c](https://github.com/jmccarrell/n100tickers/commit/38e962c))
+* cover 1999, from Nasdaq's releases ([1f01d7b](https://github.com/jmccarrell/n100tickers/commit/1f01d7b))
+
 ## 2027.2.0 (2026-12-31)
 
 ### User-Visible Changes
